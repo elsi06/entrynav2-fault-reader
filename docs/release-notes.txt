@@ -1,0 +1,7 @@
+0.1.0 — First prototype.
+
+- Read-only DTC reader over BMW ENET/HSFZ (UDS ReadDTCInformation 19 02).
+- Reads from the gateway (0x10) or a named ECU; sweeps common ECUs with --scan.
+- Decodes the ISO 14229 DTC status byte; human and JSON output.
+- Verified end-to-end against a mock gateway. Real head-unit -> gateway path
+  is not yet proven; not installable on a car head unit yet.

@@ -1,0 +1,9 @@
+Fault Reader shows the vehicle's stored fault memory (DTCs) on the iDrive
+display. Connect to home Wi-Fi is not required; the app talks to the gateway
+over the car's own diagnostic link.
+
+It is read-only: it reads diagnostic trouble codes and never clears them,
+unlocks any ECU, or writes to the vehicle.
+
+Requirements: the head unit must be able to reach the gateway as a diagnostic
+tester. This path is not yet proven on a real car (see the project README).

@@ -1,0 +1,15 @@
+{
+  "schema": 3,
+  "id": "fault-reader",
+  "name": "Fault Reader",
+  "repository": "elsi06/entrynav2-fault-reader",
+  "target": "entryevo-002.176.001-armhf",
+  "min_store_version": "0.2.0",
+  "permissions": ["vehicle-bus", "network"],
+  "description": "docs/description.txt",
+  "release_notes": "docs/release-notes.txt",
+  "files": {
+    "bin/fault-reader": "fault_read.py",
+    "share/VERSION": "VERSION"
+  }
+}
