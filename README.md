@@ -1,5 +1,8 @@
 # EntryNav2 Store — Fault Reader
 
+> [!WARNING]
+> Installing or modifying this software can brick your head unit. Recovery may require professional service or replacement, at your expense. Provided AS IS; use at your own risk, subject to applicable law. [Read the risk and liability disclaimer](DISCLAIMER.md).
+
 Read-only fault-memory (DTC) reader for the EntryNav2 Store. It reads stored
 diagnostic trouble codes from the vehicle over BMW ENET/HSFZ using UDS
 `ReadDTCInformation` (`19 02`) and shows them on the iDrive display.
@@ -84,3 +87,7 @@ Items 1–2 are only decidable on a real car or with a gateway-firmware emulator
 The HSFZ/UDS logic is ported from the Bimmercode external tester (laptop →
 ENET → gateway). This app runs from the opposite side — on the head unit — which
 is why blockers 1–2 exist.
+
+## License
+
+Available under the [MIT License](LICENSE). Use at your own risk; see the [risk and liability disclaimer](DISCLAIMER.md).
